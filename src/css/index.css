@@ -1,0 +1,46 @@
+@import "fonts.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+h1 {
+    font-family: IntegralCF;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+p {
+    font-family: Satoshi;
+    font-size: 14px;
+}
+
+nav {
+    font-family: Satoshi;
+}
+
+a {
+    font-family: Satoshi;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+ul, li {
+    font-family: Satoshi;
+}
+
+span {
+    font-family: Satoshi;
+}
+
+button {
+    font-family: Satoshi;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+input {
+    font-family: Satoshi;
+    font-size: 16px;
+    font-weight: 400;
+}
