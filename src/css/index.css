@@ -4,43 +4,346 @@
 @tailwind components;
 @tailwind utilities;
 
-h1 {
-    font-family: IntegralCF;
-    font-size: 30px;
-    font-weight: 600;
+@media screen and (max-width: 1280px) {
+    h1 {
+        font-family: IntegralCF;
+        font-size: 30px;
+        font-weight: 600;
+    }
+
+    p {
+        font-family: Satoshi;
+        font-size: 14px;
+    }
+
+    nav {
+        font-family: Satoshi;
+    }
+
+    a {
+        font-family: Satoshi;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    ul, li {
+        font-family: Satoshi;
+    }
+
+    span {
+        font-family: Satoshi;
+    }
+
+    button {
+        font-family: Satoshi;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    label {
+        font-family: Satoshi;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 33px;
+        letter-spacing: 0.005em;
+    }
+
+    .label-1 {
+        font-family: Satoshi;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 33px;
+        letter-spacing: 0.005em;
+    }
+
+    input {
+        font-family: Satoshi;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .order {
+        font-family: Satoshi;
+        font-size: 18px;
+    }
 }
 
-p {
-    font-family: Satoshi;
-    font-size: 14px;
+@media screen and (min-width: 1280px) {
+    h1 {
+        font-family: IntegralCF;
+        font-size: 30px;
+        font-weight: 600;
+    }
+
+    p {
+        font-family: Satoshi;
+        font-size: 14px;
+    }
+
+    nav {
+        font-family: Satoshi;
+    }
+
+    a {
+        font-family: Satoshi;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    ul, li {
+        font-family: Satoshi;
+    }
+
+    span {
+        font-family: Satoshi;
+    }
+
+    button {
+        font-family: Satoshi;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    label {
+        font-family: Satoshi;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 33px;
+        letter-spacing: 0.005em;
+    }
+
+    input {
+        font-family: Satoshi;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .order {
+        font-family: Satoshi;
+        font-size: 18px;
+    }
 }
 
-nav {
-    font-family: Satoshi;
+@media screen and (max-width: 1024px) {
+    h1 {
+        font-family: IntegralCF;
+        font-size: 28px;
+        font-weight: 600;
+    }
+
+    p {
+        font-family: Satoshi;
+        font-size: 13px;
+    }
+
+    nav {
+        font-family: Satoshi;
+    }
+
+    a {
+        font-family: Satoshi;
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    ul, li {
+        font-family: Satoshi;
+    }
+
+    span {
+        font-family: Satoshi;
+    }
+
+    button {
+        font-family: Satoshi;
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    label {
+        font-family: Satoshi;
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 33px;
+        letter-spacing: 0.005em;
+    }
+
+    input {
+        font-family: Satoshi;
+        font-size: 15px;
+        font-weight: 500;
+    }
+
+    .order {
+        font-family: Satoshi;
+        font-size: 17px;
+    }
 }
 
-a {
-    font-family: Satoshi;
-    font-size: 16px;
-    font-weight: 400;
+@media screen and (max-width: 768px) {
+    h1 {
+        font-family: IntegralCF;
+        font-size: 26px;
+        font-weight: 600;
+    }
+
+    p {
+        font-family: Satoshi;
+        font-size: 12px;
+    }
+
+    nav {
+        font-family: Satoshi;
+    }
+
+    a {
+        font-family: Satoshi;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    ul, li {
+        font-family: Satoshi;
+    }
+
+    span {
+        font-family: Satoshi;
+    }
+
+    button {
+        font-family: Satoshi;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    label {
+        font-family: Satoshi;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 33px;
+        letter-spacing: 0.005em;
+    }
+
+    input {
+        font-family: Satoshi;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .order {
+        font-family: Satoshi;
+        font-size: 16px;
+    }
 }
 
-ul, li {
-    font-family: Satoshi;
+@media screen and (max-width: 640px) {
+    h1 {
+        font-family: IntegralCF;
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+    p {
+        font-family: Satoshi;
+        font-size: 11px;
+    }
+
+    nav {
+        font-family: Satoshi;
+    }
+
+    a {
+        font-family: Satoshi;
+        font-size: 13px;
+        font-weight: 400;
+    }
+
+    ul, li {
+        font-family: Satoshi;
+    }
+
+    span {
+        font-family: Satoshi;
+    }
+
+    button {
+        font-family: Satoshi;
+        font-size: 13px;
+        font-weight: 400;
+    }
+
+    label {
+        font-family: Satoshi;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 33px;
+        letter-spacing: 0.005em;
+    }
+
+    input {
+        font-family: Satoshi;
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    .order {
+        font-family: Satoshi;
+        font-size: 15px;
+    }
 }
 
-span {
-    font-family: Satoshi;
-}
+@media screen and (max-width: 320px) {
+    h1 {
+        font-family: IntegralCF;
+        font-size: 22px;
+        font-weight: 600;
+    }
 
-button {
-    font-family: Satoshi;
-    font-size: 16px;
-    font-weight: 400;
-}
+    p {
+        font-family: Satoshi;
+        font-size: 10px;
+    }
 
-input {
-    font-family: Satoshi;
-    font-size: 16px;
-    font-weight: 400;
+    nav {
+        font-family: Satoshi;
+    }
+
+    a {
+        font-family: Satoshi;
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    ul, li {
+        font-family: Satoshi;
+    }
+
+    span {
+        font-family: Satoshi;
+    }
+
+    button {
+        font-family: Satoshi;
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    label {
+        font-family: Satoshi;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 33px;
+        letter-spacing: 0.005em;
+    }
+
+    input {
+        font-family: Satoshi;
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .order {
+        font-family: Satoshi;
+        font-size: 14px;
+    }
 }

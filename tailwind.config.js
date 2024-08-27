@@ -11,8 +11,8 @@ export default withMT({
   theme: {
     extend: {
       fontFamily: {
-        'integral': ['IntegralCF', 'sans-serif'],
-        'satoshi': ['Satoshi', 'sans-serif'],
+        'integral': ['IntegralCF'],
+        'satoshi': ['Satoshi'],
       },
     },
   },

@@ -93,7 +93,7 @@ const navigation = {
   ],
 };
 
-export default function Menu() {
+export default function NavMenu() {
   const [open, setOpen] = useState(false);
 
   return (
